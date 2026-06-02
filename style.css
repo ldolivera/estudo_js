@@ -39,24 +39,18 @@
         inset 3px 3px 8px rgba(0,0,0,.12),
         inset -2px -2px 6px rgba(255,255,255,.8);
     }
-
-    #display-expr {
-      font-size: 13px;
-      color: #999;
-      min-height: 18px;
-      word-break: break-all;
-      text-align: right;
-    }
-
-    #display-value {
-      font-size: 32px;
-      font-weight: 500;
-      color: #222;
-      letter-spacing: 1px;
-      word-break: break-all;
-      text-align: right;
-    }
-
+      #display {
+          width: 100%;
+          min-width: 0;
+          padding: 10px;
+          font-size: 3rem;
+          text-align: right;
+          border: none;
+          background-color: #f0f0f0;
+          .calc__display-wrapper {
+              overflow: hidden;
+          }
+      }
     /* ── Grade de botões ── */
     .calc__grid {
       display: grid;

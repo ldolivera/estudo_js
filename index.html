@@ -5,54 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    
 </head>
 <body>
     <div class="calc" id="calculadora">
 
   <!-- Display -->
   <div class="calc__display-wrapper">
-    <span id="display-expr"></span>
-    <span id="display-value">00</span>
+    <input type="text" id="display" readonly>
   </div>
 
   <!-- Botões: 5 colunas × 4 linhas -->
   <div class="calc__grid">
 
     <!-- Linha 1 -->
-    <button class="btn" id="btn-7"   data-value="7">7</button>
-    <button class="btn" id="btn-8"   data-value="8">8</button>
-    <button class="btn" id="btn-9"   data-value="9">9</button>
-    <button class="btn" id="btn-mul" data-value="x">x</button>
-    <button class="btn btn--red" id="btn-back" data-action="backspace">
+    <button onclick="adicionar('7')" class="btn" id="btn-7"   data-value="7">7</button>
+    <button onclick="adicionar('8')" class="btn" id="btn-8"   data-value="8">8</button>
+    <button onclick="adicionar('9')" class="btn" id="btn-9"   data-value="9">9</button>
+    <button onclick="adicionar('*')" class="btn" id="btn-mul" data-value="x">x</button>
+    <button onclick="apagar()" class="btn btn--red" id="btn-back" data-action="backspace">
       <!-- ícone de apagar (backspace) -->
-      <svg class="icon-backspace" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <svg  class="icon-backspace" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path d="M22 3H7c-.69 0-1.23.35-1.59.88L0 12l5.41 8.11c.36.53.9.89 1.59.89h15c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-3.59 13L16 13.59 13.59 16 12 14.41 9.59 16 8 14.41 10.41 12 8 9.59 9.59 8 12 10.41 14.41 8 16 9.59 13.41 12 16 14.41z"/>
       </svg>
     </button>
 
     <!-- Linha 2 -->
-    <button class="btn" id="btn-4"   data-value="4">4</button>
-    <button class="btn" id="btn-5"   data-value="5">5</button>
-    <button class="btn" id="btn-6"   data-value="6">6</button>
-    <button class="btn" id="btn-div" data-value="/">/</button>
-    <button class="btn" id="btn-sub" data-value="-">-</button>
+    <button onclick="adicionar('4')" class="btn" id="btn-4"   data-value="4">4</button>
+    <button onclick="adicionar('5')" class="btn" id="btn-5"   data-value="5">5</button>
+    <button onclick="adicionar('6')" class="btn" id="btn-6"   data-value="6">6</button>
+    <button onclick="adicionar('/')" class="btn" id="btn-div" data-value="/">/</button>
+    <button onclick="adicionar('-')" class="btn" id="btn-sub" data-value="-">-</button>
 
     <!-- Linha 3 -->
-    <button class="btn" id="btn-1"   data-value="1">1</button>
-    <button class="btn" id="btn-2"   data-value="2">2</button>
-    <button class="btn" id="btn-3"   data-value="3">3</button>
-    <button class="btn" id="btn-c"   data-action="clear">C</button>
-    <button class="btn" id="btn-add" data-value="+">+</button>
+    <button onclick="adicionar('1')" class="btn" id="btn-1"   data-value="1">1</button>
+    <button onclick="adicionar('2')" class="btn" id="btn-2"   data-value="2">2</button>
+    <button onclick="adicionar('3')" class="btn" id="btn-3"   data-value="3">3</button>
+    <button onclick="limpar()" class="btn" id="btn-c"   data-action="clear">C</button>
+    <button onclick="adicionar('+')" class="btn" id="btn-add" data-value="+">+</button>
 
     <!-- Linha 4 -->
-    <button class="btn" id="btn-neg" data-action="negate">+/-</button>
-    <button class="btn" id="btn-0"   data-value="0">0</button>
-    <button class="btn" id="btn-dec" data-value=",">,</button>
-    <button class="btn" id="btn-ce"  data-action="ce">CE</button>
-    <button class="btn btn--green" id="btn-eq" data-action="equals">=</button>
+    <button onclick="inverter()" class="btn" id="btn-neg" data-action="negate">+/-</button>
+    <button onclick="adicionar('0')" class="btn" id="btn-0"   data-value="0">0</button>
+    <button onclick="adicionar(',')" class="btn" id="btn-dec" data-value=",">,</button>
+    <button onclick="historico()" class="btn" id="btn-ce"  data-action="ce">H</button>
+    <button onclick="calcular()" class="btn btn--green" id="btn-eq" data-action="equals">=</button>
 
   </div>
 </div>
+  <script src="script.js"></script>
 </body>
 </html>
